@@ -83,12 +83,22 @@ Tecnologias que fazem parte dos meus próximos passos de aprendizado e desenvolv
 - **Docker:** aprendizado de conteinerização e ambientes de desenvolvimento.
 - **React:** aprofundamento no desenvolvimento de interfaces e aplicações Front-End.
 
+
 ## 📊 GitHub
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ana-Jessica&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ana-Jessica&layout=compact&langs_count=8&theme=tokyonight" alt="Linguagens mais utilizadas"/>
+  <img
+    height="180em"
+    src="./profile/stats.svg"
+    alt="Estatísticas do GitHub"
+  />
+  <img
+    height="180em"
+    src="./profile/top-langs.svg"
+    alt="Linguagens mais utilizadas"
+  />
 </p>
+
 
 ## 📫 Vamos nos conectar?
 
